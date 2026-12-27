@@ -5,7 +5,7 @@
 A pizza ordering and tracking web app built with **React**, **Vite**, **React Router v6+**, **Redux Toolkit**, and **Tailwind CSS**  
 یک وب‌اپلیکیشن سفارش و پیگیری پیتزا ساخته شده با **React**، **Vite**، **React Router v6+**، **Redux Toolkit** و **Tailwind CSS**
 
-[English](#english) • [فارسی](./README.fa.md) • [Project Structure](#project-structure)
+[English](#english) • [فارسی](./README.fa.md) • [Project Structure](./STRUCTURE.md)
 
 
 [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://reactjs.org/)
