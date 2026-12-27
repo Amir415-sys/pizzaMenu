@@ -7,7 +7,7 @@ import { useDispatch, useSelector } from 'react-redux';
 import { clearCart, getCart, getTotalCartPrice } from '../cart/CartSlice';
 import store from '../../store';
 import { formatCurrency } from '../../utils/helpers';
-import { fetchAddress } from '../user/userSlice';
+import { fetchAddress } from '../user/UserSlice';
 
 const isValidPhone = (str) =>
   /^\+?\d{1,4}?[-.\s]?\(?\d{1,3}?\)?[-.\s]?\d{1,4}[-.\s]?\d{1,4}[-.\s]?\d{1,9}$/.test(
