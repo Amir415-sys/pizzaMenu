@@ -29,12 +29,8 @@ A pizza ordering and tracking web app built with **React**, **Vite**, **React Ro
 - **Order Lifecycle:** Create orders with phone validation (`CreateOrder.jsx`), search existing orders (`SearchOrder.jsx`), and update priority/status (`UpdateOrder.jsx`).
 - **Reusable UI Layer:** Includes layout shell (`AppLayout.jsx`), header, buttons, loading indicator, and route error boundaries under `src/ui/`.
 
-### 🚀 Getting Started
-```bash
-git clone [https://github.com/Amir415-sys/pizzaMenu.git](https://github.com/Amir415-sys/pizzaMenu.git)
-cd pizzaMenu
-npm install
-npm run dev
+
+
 🇮🇷 فارسی
 📝 درباره پروژه
 
